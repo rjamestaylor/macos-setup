@@ -1,0 +1,6 @@
+copy-on-select = clipboard
+scrollback-limit = 17179869184
+link-url = true
+shell-integration-features = sudo, title
+term=xterm-256color
+keybind = shift+enter=text:\x1b\r
