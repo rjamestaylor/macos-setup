@@ -63,6 +63,39 @@ All configuration files are stored in the `dotfiles/` directory and include:
 - No hardcoded credentials in configuration files
 - Automatic backup of existing configuration files
 
+## Configuration Sync
+
+The repository includes a sync facility to keep your system configuration in sync with the repository:
+
+### Quick Status Check
+```bash
+./test-sync.sh
+```
+Shows which files have differences without making changes.
+
+### Interactive Sync
+```bash
+./sync-config.sh
+```
+For each difference found, you can choose to:
+- `y` - Update repository file from system
+- `n` - Keep repository file unchanged
+- `d` - Show detailed diff of changes
+- `s` - Skip this file
+
+The sync script automatically:
+- Creates timestamped backups before overwriting
+- Handles missing files gracefully
+- Uses colored output for better readability
+- Shows git status after completion
+
+### Tracked Configuration Files
+- Shell: `.zshrc`, `.zprofile`, `.p10k.zsh`
+- Git: `.gitconfig`
+- Terminal: `.config/ghostty/config`
+- Network: `.ssh/config`
+- AWS: `.aws/config`
+
 ## Manual Configuration
 
 For detailed information about each component, see [CONFIG.md](CONFIG.md).

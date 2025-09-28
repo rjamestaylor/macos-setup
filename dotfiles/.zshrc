@@ -9,8 +9,8 @@ export TERM=xterm-256color
 
 # History configuration
 export HIST_STAMPS="yyyy-mm-dd"
-export HISTSIZE=10000
-export SAVEHIST=10000
+export HISTSIZE=1000000
+export SAVEHIST=1000000
 setopt HIST_VERIFY
 setopt SHARE_HISTORY
 setopt APPEND_HISTORY
